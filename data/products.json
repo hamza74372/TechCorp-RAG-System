@@ -1,0 +1,103 @@
+[
+    {
+        "id": "TC-P-001",
+        "name": "TechCorp CloudSync",
+        "category": "Infrastructure",
+        "pricing": {
+            "tier_basic": 9.99,
+            "tier_pro": 29.99,
+            "tier_enterprise": 99.99
+        },
+        "features": [
+            "Automated Backups",
+            "End-to-End Encryption",
+            "Multi-region Sync"
+        ],
+        "specs": {
+            "storage": "Up to 5TB",
+            "uptime_sla": "99.99%",
+            "support": "24/7"
+        }
+    },
+    {
+        "id": "TC-P-002",
+        "name": "DevSecOps Suite",
+        "category": "Development Tools",
+        "pricing": {
+            "tier_pro": 149.0,
+            "tier_enterprise": 499.0
+        },
+        "features": [
+            "Static Code Analysis",
+            "Vulnerability Scanning",
+            "CI/CD Integration"
+        ],
+        "specs": {
+            "languages_supported": [
+                "Python",
+                "Java",
+                "Go",
+                "JS"
+            ],
+            "uptime_sla": "99.9%"
+        }
+    },
+    {
+        "id": "TC-P-003",
+        "name": "DataBridge Analytics",
+        "category": "Data & AI",
+        "pricing": {
+            "tier_basic": 49.0,
+            "tier_pro": 199.0
+        },
+        "features": [
+            "Real-time Dashboards",
+            "Predictive Analytics",
+            "Export to PDF/Excel"
+        ],
+        "specs": {
+            "max_data_sources": 50,
+            "refresh_rate": "1 minute"
+        }
+    },
+    {
+        "id": "TC-P-004",
+        "name": "TeamComm Enterprise",
+        "category": "Collaboration",
+        "pricing": {
+            "tier_basic": 0.0,
+            "tier_pro": 12.5
+        },
+        "features": [
+            "Video Conferencing",
+            "Screen Sharing",
+            "Unlimited Chat History"
+        ],
+        "specs": {
+            "max_participants": 250,
+            "mobile_app": true
+        }
+    },
+    {
+        "id": "TC-P-005",
+        "name": "Customer 360 CRM",
+        "category": "Business Software",
+        "pricing": {
+            "tier_pro": 65.0,
+            "tier_enterprise": 150.0
+        },
+        "features": [
+            "Lead Tracking",
+            "Automated Workflows",
+            "Sales Forecasting"
+        ],
+        "specs": {
+            "integrations": [
+                "Salesforce",
+                "HubSpot",
+                "Zapier"
+            ],
+            "api_access": true
+        }
+    }
+]

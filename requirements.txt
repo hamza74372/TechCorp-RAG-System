@@ -1,0 +1,17 @@
+langchain
+langchain-community
+langchain-core
+langchain-openai
+langchain-groq
+langchain-huggingface
+langchain-chroma
+chromadb
+pypdf
+docx2txt
+python-docx
+unstructured[all]
+python-dotenv
+pandas
+jupyter
+ipykernel
+rank-bm25
