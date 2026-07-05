@@ -22,7 +22,7 @@ COLLECTION_NAME = "techcorp_rag"
 EMBEDDING_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
 
 # LLM
-GROQ_MODEL = "gemma2-9b-it"
+GROQ_MODEL = "llama-3.1-8b-instant"
 
 CHUNK_SIZE = 500
 CHUNK_OVERLAP = 80

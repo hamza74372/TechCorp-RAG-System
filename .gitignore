@@ -5,6 +5,7 @@ __pycache__/
 #	Env
 .env
 #	Generated
+chroma/
 chroma_db/
 *.db-journal
 #	Jupyter
